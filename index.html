@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>나를 소개합니다</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "맑은 고딕", sans-serif;
+        }
+
+        body {
+            background: #f4f6f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #4f46e5, #2563eb);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        header h1 {
+            font-size: 3rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            margin-top: 10px;
+        }
+
+        section {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #2563eb;
+            margin-bottom: 15px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 15px;
+        }
+
+        .card {
+            background: #eef4ff;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: gray;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>안녕하세요!</h1>
+    <p>수학과 프로그래밍을 좋아하는 고등학생입니다.</p>
+</header>
+
+<section>
+    <h2>👋 소개</h2>
+    <p>
+        현재 대한민국 고등학교 1학년에 재학 중입니다.
+        수학과 정보 과목에 관심이 많으며,
+        논리적 사고를 활용한 탐구 활동을 즐깁니다.
+    </p>
+</section>
+
+<section>
+    <h2>📚 관심 분야</h2>
+
+    <div class="card-container">
+        <div class="card">
+            <h3>수학</h3>
+            <p>집합과 명제, 논리적 사고</p>
+        </div>
+
+        <div class="card">
+            <h3>프로그래밍</h3>
+            <p>Python 기초 학습 경험</p>
+        </div>
+
+        <div class="card">
+            <h3>게임</h3>
+            <p>그래픽 설정과 최적화 분석</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>🔍 진행 중인 탐구</h2>
+
+    <p>
+        게임 그래픽 옵션을 집합과 명제의 관점에서 분석하여
+        성능 최적화 조건을 찾는 심화 탐구 보고서를 작성하고 있습니다.
+    </p>
+</section>
+
+<section>
+    <h2>🎯 목표</h2>
+
+    <ul>
+        <li>프로그래밍 실력 향상</li>
+        <li>수학적 사고력 강화</li>
+        <li>게임 기술과 컴퓨터 과학 탐구</li>
+        <li>논리적인 문제 해결 능력 발전</li>
+    </ul>
+</section>
+
+<footer>
+    © 2026 My Portfolio Website
+</footer>
+
+</body>
+</html>
